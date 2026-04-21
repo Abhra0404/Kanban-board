@@ -66,23 +66,3 @@ src/
 
 All board state lives in `localStorage` under a single key defined in [src/data/initialData.js](src/data/initialData.js). Clearing site data will reset the app to a fresh default board.
 
-## Color Palette
-
-| Role             | Color       | Hex       |
-| ---------------- | ----------- | --------- |
-| Background       | Warm beige  | `#F8F5F2` |
-| Column           | Light cream | `#FFFFFF` |
-| Card             | Soft grey   | `#F1F5F9` |
-| Primary Accent   | Sage green  | `#84A98C` |
-| Secondary Accent | Muted blue  | `#A7C7E7` |
-| Text             | Dark grey   | `#1F2937` |
-| Muted Text       | Light grey  | `#6B7280` |
-| Role             | Color       | Hex       |
-| ---------------- | ----------- | --------- |
-| Background       | Warm beige  | `#F8F5F2` |
-| Column           | Light cream | `#FFFFFF` |
-| Card             | Soft grey   | `#F1F5F9` |
-| Primary Accent   | Sage green  | `#84A98C` |
-| Secondary Accent | Muted blue  | `#A7C7E7` |
-| Text             | Dark grey   | `#1F2937` |
-| Muted Text       | Light grey  | `#6B7280` |
